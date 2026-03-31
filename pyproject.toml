@@ -1,0 +1,7 @@
+[project]
+name = "useful-python-cli"
+version = "0.1.0"
+description = "Useful Python CLI tools for various tasks."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = []
