@@ -29,6 +29,14 @@ Use cases:
 1. Inspect archive content before extraction.
 2. Create portable `.tar` backups.
 
+Short example:
+
+```bash
+python -m tarfile --list -f backup.tar
+```
+
+Use this to peek inside a backup archive before extracting anything.
+
 ## `zipfile`
 
 Official docs: <https://docs.python.org/3/library/zipfile.html#zipfile-commandline>
@@ -49,6 +57,14 @@ Use cases:
 1. Package logs or reports into `.zip`.
 2. Verify ZIP files in CI helper scripts.
 
+Short example:
+
+```bash
+python -m zipfile -c logs.zip app.log error.log
+```
+
+Use this to bundle a couple of log files before sending them to a teammate.
+
 ## `gzip`
 
 Official docs: <https://docs.python.org/3/library/gzip.html#gzip-cli>
@@ -66,6 +82,14 @@ Common parameters:
 Use cases:
 1. Compress large text outputs.
 2. Decompress downloaded `.gz` artifacts quickly.
+
+Short example:
+
+```bash
+python -m gzip notes.txt
+```
+
+Use this to shrink a large text file before uploading or archiving it.
 
 ## `zipapp`
 
@@ -85,3 +109,11 @@ Common parameters:
 Use cases:
 1. Ship a simple Python app as one file.
 2. Create internal tooling bundles for easy distribution.
+
+Short example:
+
+```bash
+python -m zipapp tool -o tool.pyz -m app:main
+```
+
+Use this to turn a tiny internal helper into one file you can share around.

@@ -31,6 +31,14 @@ Use cases:
 1. Encode a text file for transport in plain-text channels.
 2. Decode Base64 payloads in debugging workflows.
 
+Short example:
+
+```bash
+python -m base64 notes.txt > notes.b64
+```
+
+Use this to turn a small text file into a plain-text blob for email or chat.
+
 ## `json`
 
 Official docs: <https://docs.python.org/3/library/json.html#json-commandline>
@@ -50,6 +58,14 @@ Use cases:
 1. Validate JSON syntax quickly.
 2. Pretty-print API responses in terminal pipelines.
 
+Short example:
+
+```bash
+python -m json.tool --indent 2 data.json
+```
+
+Use this to quickly check and tidy up a JSON file before sharing it.
+
 ## `mimetypes`
 
 Official docs: <https://docs.python.org/3/library/mimetypes.html#mimetypes-cli>
@@ -66,6 +82,14 @@ Common parameters:
 Use cases:
 1. Check expected content type from file extension.
 2. Build quick validation scripts for upload pipelines.
+
+Short example:
+
+```bash
+python -m mimetypes photo.jpg
+```
+
+Use this to confirm the MIME type you expect before uploading a file.
 
 ## `uuid`
 
@@ -86,6 +110,14 @@ Use cases:
 1. Generate random identifiers (`uuid4`) in shell scripts.
 2. Generate deterministic IDs (`uuid5`) from a fixed namespace + name.
 
+Short example:
+
+```bash
+python -m uuid -u uuid4
+```
+
+Use this to generate a quick unique ID for a note, folder, or test record.
+
 ## `calendar`
 
 Official docs: <https://docs.python.org/3/library/calendar.html#calendar-cli>
@@ -105,6 +137,14 @@ Use cases:
 1. Print a monthly calendar in terminal.
 2. Generate HTML calendar snippets.
 
+Short example:
+
+```bash
+python -m calendar 2026 4
+```
+
+Use this to print next month's calendar without opening a calendar app.
+
 ## `random`
 
 Official docs: <https://docs.python.org/3/library/random.html#random-cli>
@@ -123,3 +163,11 @@ Common parameters:
 Use cases:
 1. Quick random picking for demos.
 2. Generate sample values for ad-hoc testing.
+
+Short example:
+
+```bash
+python -m random --choice coffee tea noodles
+```
+
+Use this to make a quick lunch pick when you do not want to decide manually.
